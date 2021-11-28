@@ -1,3 +1,1 @@
-Welcome to the go.learning wiki!
-
-Testing Webhook
+Welcome to the go.learning wiki.
